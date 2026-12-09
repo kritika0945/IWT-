@@ -1,0 +1,14 @@
+Practical 10 – Introduction to Web Technologies (26CSE0106)
+Student: Kritika
+Roll No.: 2610990945
+Group: G13 | Semester: 1st | Batch: 2026
+
+AIM
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+RELEVANT DETAILS
+- Practical number: 10
+- Main file: Practical_10.html
+- Technologies: HTML5 and CSS3 where used in the supplied program; Bootstrap or browser tools where specified by the experiment.
+- Run the HTML file in a modern web browser.
+- For experiments that use external libraries or links, an internet connection may be required.

@@ -1,0 +1,14 @@
+Practical 15 – Introduction to Web Technologies (26CSE0106)
+Student: Kritika
+Roll No.: 2610990945
+Group: G13 | Semester: 1st | Batch: 2026
+
+AIM
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+RELEVANT DETAILS
+- Practical number: 15
+- Main file: Practical_15.html
+- Technologies: HTML5 and CSS3 where used in the supplied program; Bootstrap or browser tools where specified by the experiment.
+- Run the HTML file in a modern web browser.
+- For experiments that use external libraries or links, an internet connection may be required.
